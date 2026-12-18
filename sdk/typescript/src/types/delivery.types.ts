@@ -23,7 +23,7 @@ import { DeliveryStatus, DriverStatus, EscrowStatus } from './common.types';
  */
 export enum DeliveryErrorCode {
   /** The requested state transition is not permitted by the delivery state machine. */
-  InvalidState = 1,
+  InvalidState = 5,
   /** Delivery metadata failed validation (empty origin/destination, invalid weight, etc.). */
   InvalidMetadata = 2,
   /** A batch operation exceeded the maximum allowed batch size. */
